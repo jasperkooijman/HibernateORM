@@ -1,0 +1,4 @@
+dependencies {
+    api(project(":api"))
+    api("jakarta.persistence:jakarta.persistence-api:3.1.0")
+}
